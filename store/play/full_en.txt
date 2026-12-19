@@ -1,0 +1,64 @@
+Quantum Car Repair is a free point of sale for car repair workshops and garages. It works fully offline: job cards, vehicles, customers and the price list stay in a database on your phone, tablet or PC, and one workshop PC can serve all your devices on the Wi-Fi. Arabic and English, for the screens and for every printout.
+
+CHECK-IN
+• Find the car by its plate, or add it with the VIN, make, model, year and colour
+• Mileage, fuel level and the customer's complaint, with common complaints one tap away
+• A quick inspection of fluids, brakes, tyres, lights and more: OK, soon or now
+• Notes on dents and scratches, the bay, the service advisor and the promised time
+
+JOB CARDS
+• Received, diagnosis, waiting approval, in repair, waiting parts, ready and delivered
+• Late and urgent cars first, and find a job by its number or the plate
+• Parts and labour on each job, with the mechanic who did the work
+• Comeback jobs linked to the first one, for work under warranty
+
+ESTIMATES AND INVOICES
+• Send the estimate by WhatsApp or print it, then mark each line approved or declined
+• The invoice takes only the approved lines; declined work stays on the car's history
+• Counter sales of parts without a job card
+• Take a part payment and the rest at hand-over
+
+PRICE LIST
+• Labour by hours at your rate, or at a fixed price
+• Parts by part number and brand, with cost, stock and a low-stock warning
+• Warranty by months or kilometres on any part or labour
+• A sample price list to start with, in Arabic or English
+
+VEHICLES
+• Every job and invoice a car ever had, and what is still under warranty
+• Set the next service at hand-over, and see which cars are due
+• Print the vehicle's history
+
+PRINTING
+• 80 mm or 58 mm thermal receipts with the logo
+• A4 job cards and estimates with the customer's signature line
+• Key tags, A4 tax invoices and customer statements
+• Direct printing to a network receipt printer, with the cash drawer
+
+BOOKINGS
+• Book services, pickups and deliveries by time and staff member
+• Check a car in straight from its booking
+
+SEVERAL DEVICES
+• Turn on the shop server on the Windows PC
+• The counter, tablets in the bays and advisors' phones connect by scanning a code
+• Every device sees the same job cards, vehicles and price list
+
+STAFF
+• Managers, service advisors, mechanics, electricians, body workers, cashiers and drivers, with hours, salary and commission
+• With one person, nothing asks for staff
+
+SAUDI ARABIA (ZATCA)
+• Tax invoices with the QR code
+• Phase 2 (Fatoora): sign and report each invoice, and a credit note when one is voided
+
+REPORTS
+• Job cards, work done, mechanics, vehicles, bookings, staff, customers, sales, parts profit, tax, expenses, purchases, balances and stock, with PDF export
+
+ALSO
+• WhatsApp messages when a car is received, the estimate is ready, the car is ready or a service is due
+• Parts purchases from suppliers, and expenses
+• Backup and restore of the whole database to one file
+• No account, no ads, no tracking
+
+Need branches, accounting or more users? See Quantum Billing, from the same team.
