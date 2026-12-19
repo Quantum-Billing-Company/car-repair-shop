@@ -903,7 +903,7 @@ class _JobScreenState extends State<JobScreen> {
               dense: true,
               leading: const Icon(Icons.speed_rounded),
               title: Text(tr('mileage')),
-              trailing: Text('${app.number(jj.mileage)} ${tr('km')}  ·  ${tr('fuel_level')} ${jj.fuel}/8'),
+              trailing: Text('${app.number(jj.mileage)}\u00A0${tr('km')}  ·  ${tr('fuel_level')} ${jj.fuel}/8'),
             ),
             ListTile(
               dense: true,

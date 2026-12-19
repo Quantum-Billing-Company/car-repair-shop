@@ -641,7 +641,7 @@ class _ClientScreenState extends State<ClientScreen> {
               leading: PlateChip(v.plate),
               title: Text(v.title.isEmpty ? '-' : v.title),
               subtitle: Text([
-                if (v.mileage > 0) '${app.number(v.mileage)} ${tr('km')}',
+                if (v.mileage > 0) '${app.number(v.mileage)}\u00A0${tr('km')}',
                 if (v.serviceDue()) tr('service_due'),
               ].join('  ·  ')),
               onTap: () => _go(VehicleScreen(id: v.id!)),

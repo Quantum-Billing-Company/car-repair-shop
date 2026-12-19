@@ -256,7 +256,7 @@ class _InvoiceScreenState extends State<InvoiceScreen> {
                     ListTile(
                       leading: PlateChip(s.plate!),
                       title: Text(s.vehicleTitle ?? ''),
-                      subtitle: s.mileage > 0 ? Text('${app.number(s.mileage)} ${tr('km')}') : null,
+                      subtitle: s.mileage > 0 ? Text('${app.number(s.mileage)}\u00A0${tr('km')}') : null,
                     ),
                   ListTile(
                     dense: true,

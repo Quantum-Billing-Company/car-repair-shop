@@ -217,7 +217,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         ListTile(
           leading: const Icon(Icons.event_repeat_rounded),
           title: Text(tr('service_interval')),
-          subtitle: Text('${app.number(app.serviceKm)} ${tr('km')}  ·  ${app.serviceMonths} ${tr('months')}'),
+          subtitle: Text('${app.number(app.serviceKm)}\u00A0${tr('km')}  ·  ${app.serviceMonths} ${tr('months')}'),
           onTap: () async {
             await _text('service_km', '${tr('service_interval')} (${tr('km')})', '${app.serviceKm}', number: true);
             if (mounted) {

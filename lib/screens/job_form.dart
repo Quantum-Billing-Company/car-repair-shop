@@ -298,7 +298,7 @@ class _JobFormState extends State<JobForm> {
                 ? Text(tr('choose_vehicle_hint'))
                 : Text([
                     if ((_vehicle!.vin ?? '').isNotEmpty) _vehicle!.vin!,
-                    if (_vehicle!.mileage > 0) '${tr('last_mileage')}: ${app.number(_vehicle!.mileage)} ${tr('km')}',
+                    if (_vehicle!.mileage > 0) '${tr('last_mileage')}: ${app.number(_vehicle!.mileage)}\u00A0${tr('km')}',
                   ].join('  ·  ')),
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: _pickVehicle,

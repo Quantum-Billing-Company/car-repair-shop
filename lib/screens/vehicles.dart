@@ -133,7 +133,7 @@ class _VehiclePickerState extends State<_VehiclePicker> {
                     title: Text(v.title.isEmpty ? v.plate : v.title),
                     subtitle: Text([
                       if ((v.partyName ?? '').isNotEmpty) v.partyName!,
-                      if (v.mileage > 0) '${app.number(v.mileage)} ${tr('km')}',
+                      if (v.mileage > 0) '${app.number(v.mileage)}\u00A0${tr('km')}',
                     ].join('  ·  ')),
                     onTap: () => Navigator.pop(context, v),
                   ),
@@ -229,7 +229,7 @@ class _VehiclesScreenState extends State<VehiclesScreen> {
                             title: Text(v.title.isEmpty ? '-' : v.title, style: const TextStyle(fontWeight: FontWeight.w600)),
                             subtitle: Text([
                               if ((v.partyName ?? '').isNotEmpty) v.partyName!,
-                              if (v.mileage > 0) '${app.number(v.mileage)} ${tr('km')}',
+                              if (v.mileage > 0) '${app.number(v.mileage)}\u00A0${tr('km')}',
                               if (due) tr('service_due'),
                             ].join('  ·  ')),
                             trailing: due && (v.partyPhone ?? '').isNotEmpty
@@ -535,12 +535,12 @@ class _VehicleScreenState extends State<VehicleScreen> {
               if ((v.color ?? '').isNotEmpty) KV(tr('color'), v.color!),
               if ((v.engine ?? '').isNotEmpty) KV(tr('engine'), v.engine!),
               if (v.fuel != null) KV(tr('fuel_type'), tr('fuel_${v.fuel}')),
-              KV(tr('mileage'), '${app.number(v.mileage)} ${tr('km')}'),
+              KV(tr('mileage'), '${app.number(v.mileage)}\u00A0${tr('km')}'),
               if (v.nextServiceKm != null || v.nextServiceDate != null)
                 KV(
                   tr('next_service'),
                   [
-                    if (v.nextServiceKm != null) '${app.number(v.nextServiceKm!)} ${tr('km')}',
+                    if (v.nextServiceKm != null) '${app.number(v.nextServiceKm!)}\u00A0${tr('km')}',
                     if (v.nextServiceDate != null) app.date(v.nextServiceDate!),
                   ].join('  ·  '),
                   color: v.serviceDue() ? cs.error : null,
@@ -588,7 +588,7 @@ class _VehicleScreenState extends State<VehicleScreen> {
                   leading: const Icon(Icons.verified_user_rounded, color: Color(0xFF2E7D32)),
                   title: Text(w.$1.name),
                   subtitle: Text(
-                      '${app.date(w.$2)}${w.$3 > 0 ? '  ·  ${app.number(w.$3)} ${tr('km')}' : ''}  ·  ${warrantyText(w.$1.warrantyMonths, w.$1.warrantyKm)}'),
+                      '${app.date(w.$2)}${w.$3 > 0 ? '  ·  ${app.number(w.$3)}\u00A0${tr('km')}' : ''}  ·  ${warrantyText(w.$1.warrantyMonths, w.$1.warrantyKm)}'),
                 ),
             ]),
           ),
@@ -605,7 +605,7 @@ class _VehicleScreenState extends State<VehicleScreen> {
               title: Text('#${j.ticket}', maxLines: 1),
               subtitle: Text([
                 app.date(j.date),
-                if (j.mileage > 0) '${app.number(j.mileage)} ${tr('km')}',
+                if (j.mileage > 0) '${app.number(j.mileage)}\u00A0${tr('km')}',
                 if ((j.complaint ?? '').isNotEmpty) j.complaint!,
               ].join('  ·  '), maxLines: 2, overflow: TextOverflow.ellipsis),
               trailing: StatusPill(j.status, late: j.isLate()),
