@@ -602,8 +602,9 @@ class _VehicleScreenState extends State<VehicleScreen> {
                 backgroundColor: (statusColors[j.status] ?? Colors.grey).withValues(alpha: 0.15),
                 child: Icon(statusIcons[j.status], color: statusColors[j.status], size: 20),
               ),
-              title: Text('#${j.ticket}  ·  ${app.date(j.date)}'),
+              title: Text('#${j.ticket}', maxLines: 1),
               subtitle: Text([
+                app.date(j.date),
                 if (j.mileage > 0) '${app.number(j.mileage)} ${tr('km')}',
                 if ((j.complaint ?? '').isNotEmpty) j.complaint!,
               ].join('  ·  '), maxLines: 2, overflow: TextOverflow.ellipsis),
